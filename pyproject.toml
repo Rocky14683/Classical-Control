@@ -1,0 +1,19 @@
+[project]
+name = "cs458-assignment5"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "gy>=1.0.2",
+    "gym>=0.26.2",
+    "gymnasium>=1.2.2",
+    "matplotlib>=3.10.7",
+    "media>=0.1.6",
+    "notebook>=7.5.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "pybullet-gym",
+]
